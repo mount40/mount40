@@ -11,7 +11,7 @@ server and networking code. On the side I build LLM systems end to end.
 | [**Resolvia**](https://github.com/mount40/Resolvia) | Complaint triage and reply drafting on the Claude API. Safety rules are enforced in code, not only in the prompt: citations are checked word for word, and nothing is sent without a logged human approval. Eval harness, 120+ tests per edition. |
 | [**Blazemaps**](https://github.com/mount40/Blazemaps) | Wildfire detection that ran on a satellite's Raspberry Pi in orbit. Only fire coordinates were downlinked, never images. (Space Challenges 2022, team project.) |
 | [**smet**](https://github.com/mount40/smet) | Landfill candidates from Sentinel-2 and methane anomalies from Sentinel-5P. The README tells the story of five stacked API bugs and the tests that pin them. |
-| [**zmm-blabber**](https://github.com/mount40/zmm-blabber) | A GPT-style transformer written and trained from scratch. |
+| [**zmm-blabber**](https://github.com/mount40/zmm-blabber) | A GPT-style transformer written and trained from scratch in PyTorch on "Zen and the Art of Motorcycle Maintenance" |
 | [**night-guy-engine**](https://github.com/mount40/night-guy-engine) | A from-scratch C++ engine: Win32 platform layer, memory arenas, Direct3D 12. |
 
 **Work, briefly:** game servers and internal tools at Gameloft (Elixir, Python,
